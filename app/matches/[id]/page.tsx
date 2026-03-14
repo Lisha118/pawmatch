@@ -67,7 +67,7 @@ export default function ChatPage() {
   };
 
   return (
-    <div className="flex flex-col h-screen sm:h-[calc(100vh)] relative overflow-hidden bg-gray-50/50 dark:bg-gray-900/50">
+    <div className="flex flex-col h-[calc(100dvh-5rem)] sm:h-[calc(100dvh-4rem)] xl:h-[100dvh] relative overflow-hidden bg-gray-50/50 dark:bg-gray-900/50">
 
       {/* Chat Header */}
       <div className="glass z-20 px-4 sm:px-6 py-3 flex items-center justify-between shadow-sm flex-shrink-0 border-b border-gray-200/50 dark:border-gray-700/50">
